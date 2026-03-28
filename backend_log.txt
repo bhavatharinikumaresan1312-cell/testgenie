@@ -1,0 +1,138 @@
+INFO:     Will watch for changes in these directories: ['d:\\TestGenie']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [20596] using WatchFiles
+INFO:     Started server process [26312]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:56268 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56275 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+2026-03-27 17:19:26,516 | INFO | backend.routes.test_routes | Generating tests | type=InputType.code | lang=Language.auto
+2026-03-27 17:19:26,519 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=100%)
+2026-03-27 17:19:26,532 | ERROR | backend.routes.test_routes | Generation failed: No module named 'backend.services.formatters'
+INFO:     127.0.0.1:56285 - "POST /api/generate-tests HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:54251 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54255 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+2026-03-27 17:24:57,609 | INFO | backend.routes.test_routes | Generating tests | type=InputType.code | lang=Language.auto
+2026-03-27 17:24:57,610 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=100%)
+2026-03-27 17:24:57,613 | ERROR | backend.routes.test_routes | Generation failed: No module named 'backend.services.formatters'
+INFO:     127.0.0.1:54259 - "POST /api/generate-tests HTTP/1.1" 500 Internal Server Error
+2026-03-27 17:25:34,599 | INFO | backend.routes.test_routes | Generating tests | type=InputType.api | lang=Language.auto
+2026-03-27 17:25:34,599 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=0%)
+2026-03-27 17:25:34,605 | ERROR | backend.routes.test_routes | Generation failed: No module named 'backend.services.formatters'
+INFO:     127.0.0.1:54264 - "POST /api/generate-tests HTTP/1.1" 500 Internal Server Error
+WARNING:  WatchFiles detected changes in 'backend\services\llm_provider.py'. Reloading...
+ INFO:     127.0.0.1:56528 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56536 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+2026-03-27 17:28:08,832 | INFO | backend.routes.test_routes | Generating tests | type=InputType.code | lang=Language.auto
+2026-03-27 17:28:08,834 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=100%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:56539 - "POST /api/generate-tests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56553 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52223 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53301 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54441 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+2026-03-27 18:03:37,980 | INFO | backend.routes.test_routes | Generating tests | type=InputType.api | lang=Language.auto
+2026-03-27 18:03:37,980 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=0%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:64868 - "POST /api/generate-tests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51103 - "GET /api/auth/me HTTP/1.1" 200 OK
+2026-03-27 18:05:35,340 | INFO | backend.routes.test_routes | Generating tests | type=InputType.api | lang=Language.auto
+2026-03-27 18:05:35,340 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=0%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:59016 - "POST /api/generate-tests HTTP/1.1" 200 OK
+2026-03-27 18:06:20,816 | INFO | backend.routes.test_routes | Generating tests | type=InputType.user_story | lang=Language.auto
+2026-03-27 18:06:20,818 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=100%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:51217 - "POST /api/generate-tests HTTP/1.1" 200 OK
+2026-03-27 18:06:47,348 | INFO | backend.routes.test_routes | Generating tests | type=InputType.pseudocode | lang=Language.auto
+2026-03-27 18:06:47,350 | INFO | backend.routes.test_routes | Auto-detected language: javascript (confidence=67%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:49678 - "POST /api/generate-tests HTTP/1.1" 200 OK
+2026-03-27 18:06:56,672 | INFO | backend.routes.test_routes | Generating tests | type=InputType.code | lang=Language.auto
+2026-03-27 18:06:56,674 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=100%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:59189 - "POST /api/generate-tests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57544 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+2026-03-27 18:20:10,345 | INFO | backend.routes.test_routes | Generating tests | type=InputType.api | lang=Language.auto
+2026-03-27 18:20:10,346 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=0%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:50177 - "POST /api/generate-tests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61364 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63247 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+2026-03-27 19:05:14,464 | INFO | backend.routes.test_routes | Generating tests | type=InputType.user_story | lang=Language.auto
+2026-03-27 19:05:14,466 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=100%)
+2026-03-27 19:05:24,672 | INFO | backend.routes.test_routes | Generating tests | type=InputType.api | lang=Language.auto
+2026-03-27 19:05:24,672 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=0%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:55632 - "POST /api/generate-tests HTTP/1.1" 200 OK
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:55777 - "POST /api/generate-tests HTTP/1.1" 200 OK
+2026-03-27 19:11:44,110 | INFO | backend.routes.run_tests | Running 7 test cases (language=python, mode=None)
+INFO:     127.0.0.1:59322 - "POST /api/run-tests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62127 - "GET /api/auth/me HTTP/1.1" 200 OK
+2026-03-27 19:32:32,872 | INFO | backend.routes.test_routes | Generating tests | type=InputType.api | lang=Language.auto
+2026-03-27 19:32:32,873 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=0%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:54758 - "POST /api/generate-tests HTTP/1.1" 200 OK
+2026-03-27 19:33:08,746 | INFO | backend.routes.run_tests | Running 7 test cases (language=python, mode=None)
+INFO:     127.0.0.1:60215 - "POST /api/run-tests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60584 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60586 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+2026-03-27 19:33:39,048 | INFO | backend.routes.test_routes | Generating tests | type=InputType.api | lang=Language.auto
+2026-03-27 19:33:39,049 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=0%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:57514 - "POST /api/generate-tests HTTP/1.1" 200 OK
+2026-03-27 19:34:28,151 | INFO | backend.routes.run_tests | Running 7 test cases (language=python, mode=None)
+INFO:     127.0.0.1:65254 - "POST /api/run-tests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64542 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54388 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54390 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+2026-03-27 19:41:03,567 | INFO | backend.routes.test_routes | Generating tests | type=InputType.api | lang=Language.auto
+2026-03-27 19:41:03,568 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=0%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:49937 - "POST /api/generate-tests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59537 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50716 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57429 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61010 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61012 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56822 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53985 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57355 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57357 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49677 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54675 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52266 - "POST /generate-tests HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53687 - "POST /improve-code HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55670 - "POST /generate-tests HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49983 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61452 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61454 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63585 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63587 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52681 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65222 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55973 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55976 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55856 - "GET /api/history?page=1&limit=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59293 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53613 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56376 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65052 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57168 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50052 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55139 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56945 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56947 - "GET /api/history?limit=1 HTTP/1.1" 200 OK
+2026-03-28 01:03:52,572 | INFO | backend.routes.test_routes | Generating tests | type=InputType.code | lang=Language.auto
+2026-03-28 01:03:52,582 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=100%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:63606 - "POST /api/generate-tests HTTP/1.1" 200 OK
+2026-03-28 01:05:00,782 | INFO | backend.routes.test_routes | Generating tests | type=InputType.api | lang=Language.auto
+2026-03-28 01:05:00,783 | INFO | backend.routes.test_routes | Auto-detected language: python (confidence=0%)
+[openai] generation failed, falling back: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+INFO:     127.0.0.1:56008 - "POST /api/generate-tests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64644 - "GET /api/history?page=1&limit=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50193 - "POST /generate-tests HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54878 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55398 - "GET /docs HTTP/1.1" 200 OK

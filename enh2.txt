@@ -1,0 +1,28 @@
+import logging
+
+logger = logging.getLogger(__name__)
+
+def calculate_discount(price: int, discount: int) -> float:
+    """
+    TODO: Describe what calculate_discount() does.
+    
+    Args:
+        price (int): Description of price.
+        discount (int): Description of discount.
+    
+    Returns:
+        float: TODO: Describe the return value.
+    
+    Raises:
+        ValueError: If any required input is None or invalid.
+        TypeError: If inputs are of the wrong type.
+    """
+    if price is None:
+        raise ValueError(f"price cannot be None")
+    if not isinstance(price, (int, float)):
+        raise TypeError(f"price must be numeric, got {type(price).__name__}")
+    if discount is None:
+        raise ValueError(f"discount cannot be None")
+    if not isinstance(discount, (int, float)):
+        raise TypeError(f"discount must be numeric, got {type(discount).__name__}")
+    return price * (1 - discount / 100)

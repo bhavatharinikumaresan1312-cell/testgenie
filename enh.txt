@@ -1,0 +1,28 @@
+changes=True
+imps=5
+---
+from typing import Any
+import logging
+
+logger = logging.getLogger(__name__)
+
+def add(a: Any, b: Any) -> float:
+    """
+    TODO: Describe what add() does.
+    
+    Args:
+        a (Any): Description of a.
+        b (Any): Description of b.
+    
+    Returns:
+        float: TODO: Describe the return value.
+    
+    Raises:
+        ValueError: If any required input is None or invalid.
+        TypeError: If inputs are of the wrong type.
+    """
+    if a is None:
+        raise ValueError(f"a cannot be None")
+    if b is None:
+        raise ValueError(f"b cannot be None")
+    return a + b

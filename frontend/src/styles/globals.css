@@ -1,0 +1,341 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+/* ── Design Tokens ── */
+:root {
+  --purple:      #7353F6;
+  --graphite:    #2C2C2C;
+  --white:       #FFFFFF;
+  --sky:         #00C0FF;
+  --pale-purple: #A88BFF;
+  --lavender:    #EBE4FF;
+  --light-gray:  #EBEBEB;
+  --text-dark:   #231F20;
+  --grad-from:   #7353F6;
+  --grad-to:     #00C0FF;
+  --page-bg:     #F4F4F6;
+  --surface-soft:#FBFAFF;
+  --surface-blue:#EEF9FF;
+  --shadow-soft: 0 18px 48px rgba(44,44,44,0.08);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Montserrat', system-ui, sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(115,83,246,0.08), transparent 26%),
+    radial-gradient(circle at top right, rgba(0,192,255,0.08), transparent 24%),
+    var(--page-bg);
+  color: var(--text-dark);
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+button, select, input, textarea {
+  font: inherit;
+}
+
+button, [role="button"], select {
+  touch-action: manipulation;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D0D0D0; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #B0B0B0; }
+
+/* ── Selection ── */
+::selection { background: rgba(115,83,246,0.18); color: var(--text-dark); }
+
+/* ── Focus ── */
+:focus-visible {
+  outline: 2px solid rgba(115,83,246,0.5);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+/* ── Typography ── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Bebas Neue', sans-serif;
+  color: var(--text-dark);
+  letter-spacing: 0.04em;
+}
+
+/* ── Gradient text ── */
+.gradient-text {
+  background: linear-gradient(135deg, var(--grad-from) 0%, var(--grad-to) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Primary gradient button ── */
+.btn-gradient {
+  background: linear-gradient(135deg, var(--grad-from), var(--grad-to));
+  box-shadow: 0 10px 28px rgba(115,83,246,0.28);
+  transition: all 0.2s ease;
+  color: #fff;
+  font-weight: 600;
+}
+.btn-gradient:hover:not(:disabled) {
+  box-shadow: 0 14px 34px rgba(115,83,246,0.34);
+  transform: translateY(-1px);
+}
+.btn-gradient:active:not(:disabled) { transform: translateY(0); }
+
+/* ── Secondary button ── */
+.btn-secondary {
+  background: var(--lavender);
+  color: var(--text-dark);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-secondary:hover:not(:disabled) {
+  background: #DDD4FF;
+  transform: scale(1.02);
+}
+
+/* ── Outline button ── */
+.btn-outline {
+  background: #FFFFFF;
+  border: 1.5px solid var(--light-gray);
+  color: var(--text-dark);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-outline:hover:not(:disabled) {
+  border-color: var(--purple);
+  color: var(--purple);
+  transform: scale(1.02);
+}
+
+/* ── Surface tokens ── */
+.surface {
+  background: #FFFFFF;
+  border: 1px solid var(--light-gray);
+  border-radius: 16px;
+}
+.surface-raised {
+  background: #FFFFFF;
+  border: 1px solid var(--light-gray);
+  border-radius: 16px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* ── Input base ── */
+.input-base {
+  background: #FFFFFF;
+  border: 1.5px solid rgba(115,83,246,0.14);
+  color: var(--text-dark);
+  border-radius: 16px;
+  height: 48px;
+  padding: 0 16px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  font-size: 0.9375rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+}
+.input-base::placeholder { color: #ABABAB; }
+.input-base:focus {
+  outline: none;
+  border-color: var(--purple);
+  box-shadow: 0 0 0 3px rgba(115,83,246,0.12);
+}
+
+/* ── Textarea variant ── */
+.textarea-base {
+  background: #FFFFFF;
+  border: 1.5px solid rgba(115,83,246,0.14);
+  color: var(--text-dark);
+  border-radius: 16px;
+  padding: 14px 16px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  font-size: 0.9375rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  resize: none;
+  line-height: 1.6;
+}
+.textarea-base::placeholder { color: #ABABAB; }
+.textarea-base:focus {
+  outline: none;
+  border-color: var(--purple);
+  box-shadow: 0 0 0 3px rgba(115,83,246,0.12);
+}
+
+/* ── Panel divider ── */
+.panel-divider {
+  width: 4px;
+  background: var(--light-gray);
+  flex-shrink: 0;
+  position: relative;
+  cursor: col-resize;
+  transition: background 0.2s;
+}
+.panel-divider::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 12px;
+  left: -4px;
+}
+.panel-divider:hover { background: var(--purple); }
+
+/* ── Method badge colors ── */
+.method-GET    { color: #16a34a; }
+.method-POST   { color: #0284c7; }
+.method-PUT    { color: #d97706; }
+.method-DELETE { color: #dc2626; }
+.method-PATCH  { color: #7c3aed; }
+
+/* ── Skeleton shimmer ── */
+@keyframes shimmer {
+  0%   { background-position: -800px 0; }
+  100% { background-position: 800px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #EBEBEB 25%, #F5F5F5 50%, #EBEBEB 75%);
+  background-size: 1600px 100%;
+  animation: shimmer 1.8s infinite;
+  border-radius: 12px;
+}
+
+/* ── Card ── */
+.card {
+  background: #FFFFFF;
+  border: 1px solid rgba(115,83,246,0.12);
+  border-radius: 24px;
+  box-shadow: var(--shadow-soft);
+}
+
+.agentica-select {
+  appearance: none;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.98) 0%, rgba(251,250,255,0.98) 100%);
+  border: 1.5px solid rgba(115,83,246,0.14);
+  border-radius: 16px;
+  color: var(--graphite);
+  padding: 12px 16px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(44,44,44,0.05);
+}
+
+.agentica-select:focus {
+  outline: none;
+  border-color: var(--purple);
+  box-shadow: 0 0 0 3px rgba(115,83,246,0.12);
+}
+
+.agentica-outline-btn {
+  background: #FFFFFF;
+  border: 1.5px solid rgba(115,83,246,0.14);
+  color: var(--graphite);
+  box-shadow: 0 8px 20px rgba(44,44,44,0.05);
+}
+
+.agentica-outline-btn:hover:not(:disabled) {
+  border-color: var(--purple);
+  color: var(--purple);
+}
+
+.agentica-tab-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  padding: 0.625rem;
+  border-radius: 1.25rem;
+  background: linear-gradient(180deg, rgba(244,244,246,0.96) 0%, rgba(255,255,255,0.9) 100%);
+  border: 1px solid rgba(115,83,246,0.1);
+}
+
+.agentica-tab-button {
+  min-height: 3rem;
+  padding: 0 1.125rem;
+  border-radius: 1rem;
+  border: 1px solid transparent;
+  color: #555;
+  background: rgba(255,255,255,0.82);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(44,44,44,0.04);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, color 0.18s ease, background 0.18s ease;
+}
+
+.agentica-tab-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: rgba(115,83,246,0.24);
+  color: var(--purple);
+  box-shadow: 0 10px 22px rgba(44,44,44,0.08);
+}
+
+.agentica-tab-button.active {
+  color: #FFFFFF;
+  background: linear-gradient(135deg, var(--grad-from), var(--grad-to));
+  box-shadow: 0 12px 28px rgba(115,83,246,0.24);
+}
+
+@media (max-width: 640px) {
+  .agentica-tab-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+
+  .agentica-tab-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ── Page container ── */
+.page-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+@media (max-width: 1024px) {
+  .page-container {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+
+  .page-container {
+    padding: 16px;
+  }
+
+  .btn-gradient,
+  .btn-secondary,
+  .btn-outline {
+    min-height: 46px;
+  }
+
+  .input-base,
+  .textarea-base {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-container {
+    padding: 14px;
+  }
+
+  .mobile-safe-bottom {
+    padding-bottom: 88px;
+  }
+}
