@@ -1,7 +1,7 @@
 {
-  "name": "my-frontend-extension",
-  "displayName": "My Frontend Extension",
-  "description": "VS Code extension wrapping my React app",
+  "name": "testgen-ai-extension",
+  "displayName": "TestGen AI",
+  "description": "VS Code sidebar assistant for explaining code and generating tests",
   "version": "1.0.0",
   "publisher": "yourname",
   "engines": {
@@ -17,7 +17,7 @@
       "activitybar": [
         {
           "id": "myFrontendSidebar",
-          "title": "My Frontend Extension",
+          "title": "TestGen AI",
           "icon": "media/sidebar.svg"
         }
       ]
@@ -26,7 +26,7 @@
       "myFrontendSidebar": [
         {
           "id": "myFrontendWebview",
-          "name": "My Frontend",
+          "name": "TestGen AI",
           "type": "webview"
         }
       ]
@@ -34,7 +34,7 @@
     "commands": [
       {
         "command": "extension.showFrontend",
-        "title": "Show Frontend"
+        "title": "Open TestGen AI"
       }
     ]
   },

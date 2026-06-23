@@ -142,7 +142,7 @@ export default function LandingPage() {
             <span className="gradient-text">In Seconds</span>
           </h1>
 
-          <p className="mx-auto mb-10 text-lg leading-relaxed" style={{ color: '#888', maxWidth: '600px' }}>
+          <p className="mx-auto mb-10 text-lg leading-relaxed text-center" style={{ color: '#888', maxWidth: '600px' }}>
             From code snippets, REST APIs, or user stories — get comprehensive Pytest, JUnit, and Jest test suites covering every edge case automatically.
           </p>
 

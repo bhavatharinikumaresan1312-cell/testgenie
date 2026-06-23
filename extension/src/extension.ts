@@ -9,15 +9,11 @@ export function activate(context: vscode.ExtensionContext) {
 
     const openPanel = () => {
         const panel = vscode.window.createWebviewPanel(
-            'myFrontend',
-            'My Frontend',
+            'testGenAi',
+            'TestGen AI',
             vscode.ViewColumn.One,
             { enableScripts: true }
         );
-        panel.webview.options = {
-            enableScripts: true,
-            localResourceRoots: [vscode.Uri.joinPath(context.extensionUri, '..', 'frontend', 'dist')]
-        };
         panel.webview.html = sidebarProvider.getHtmlForWebview(panel.webview);
     };
 
